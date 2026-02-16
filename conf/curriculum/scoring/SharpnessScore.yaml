@@ -1,0 +1,8 @@
+id: SharpnessScore
+type: SharpnessScore
+_target_: sharpness_score.SharpnessScore
+stop: best # "best" or "last"
+subset: train # train, dev, test
+number_of_rand_directions: 3 # number of random direction iterations (seeds 1, 2, 3, ...)
+
+run_name: ToyTabular-C_ToyFFNN_Adam_0.001_32_epoch_5_None_None_N_N_None_None_1_0_1 # has to be defined based on a finished run

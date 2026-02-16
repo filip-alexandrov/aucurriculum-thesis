@@ -1,0 +1,14 @@
+defaults:
+  - _aucurriculum_score_
+  - _self_
+
+results_dir: results
+experiment_id: default
+device: cpu
+
+hydra:
+  sweeper:
+    params:
+      curriculum/scoring: none
+correlation:
+  correlation_matrix: all

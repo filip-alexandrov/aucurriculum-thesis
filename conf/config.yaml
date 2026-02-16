@@ -1,0 +1,24 @@
+defaults:
+  - _aucurriculum_train_
+  - _self_
+
+results_dir: results
+experiment_id: default
+iterations: 2
+
+hydra:
+  sweeper:
+    params:
+      +seed: 1
+      +batch_size: 32
+      +learning_rate: 0.001
+      dataset: CIFAR-10
+      model: Cnn10
+      optimizer: Adam
+      curriculum: None
+      curriculum/sampling: None
+      curriculum/scoring: None
+      curriculum/pacing: None
+      curriculum.pacing.initial_size: 1
+      curriculum.pacing.final_iteration: 0
+      device: cpu
